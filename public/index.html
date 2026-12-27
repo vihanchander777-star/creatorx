@@ -1,1 +1,122 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CreatorX - Your AI-powered creator operating system.">
+  <title>CreatorX | AI Creator Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOMEPAGE -->
+<div id="homePage">
+  <nav class="navbar">
+    <a class="brand" href="#" onclick="showHome()">Creator<span>X</span></a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <button class="btn btn-outline" onclick="showDashboard()">Login</button>
+      <button class="btn btn-primary" onclick="showDashboard()">Get Started</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">✦ YOUR AI CREATOR OPERATING SYSTEM</span>
+        <h1>Create better.<br><span class="gradient">Grow smarter.</span></h1>
+        <p>Research ideas, write scripts, plan videos and manage your creator workflow from one powerful workspace.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" onclick="showDashboard()">Explore CreatorX →</button>
+          <a class="btn btn-outline btn-large" href="#features">Explore Features</a>
+        </div>
+        <div class="hero-note">One workspace. Your entire creator workflow.</div>
+      </div>
+
+      <div class="hero-preview">
+        <div class="preview-top">
+          <strong>CreatorX Overview</strong>
+          <span class="status-dot">● DEMO</span>
+        </div>
+        <div class="preview-grid">
+          <div class="stat-box"><small>Total Views</small><strong>—</strong></div>
+          <div class="stat-box"><small>Subscribers</small><strong>—</strong></div>
+          <div class="stat-box"><small>Ideas Created</small><strong>0</strong></div>
+          <div class="stat-box"><small>Videos Created</small><strong>0</strong></div>
+        </div>
+        <div class="preview-chart">
+          <div style="height:35%"></div>
+          <div style="height:60%"></div>
+          <div style="height:45%"></div>
+          <div style="height:75%"></div>
+          <div style="height:55%"></div>
+          <div style="height:90%"></div>
+          <div style="height:68%"></div>
+        </div>
+        <p class="muted small">Connect your channel to view real analytics.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <span class="eyebrow">THE CREATOR TOOLKIT</span>
+        <h2>Everything in one place.</h2>
+        <p>Tools to organize your entire content creation process.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span>💡</span><h3>Idea Generator</h3><p>Develop new video concepts and hooks.</p></article>
+        <article class="feature-card"><span>✍️</span><h3>Script Studio</h3><p>Write and organize your video scripts.</p></article>
+        <article class="feature-card"><span>🎬</span><h3>Video Studio</h3><p>Manage your video production workflow.</p></article>
+        <article class="feature-card"><span>🎨</span><h3>Thumbnail Studio</h3><p>Plan attractive video thumbnails.</p></article>
+        <article class="feature-card"><span>📅</span><h3>Content Calendar</h3><p>Organize your upcoming publishing schedule.</p></article>
+        <article class="feature-card"><span>📊</span><h3>Analytics</h3><p>Understand your channel performance.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-section" id="pricing">
+      <span class="eyebrow">START BUILDING</span>
+      <h2>Your creator workspace starts here.</h2>
+      <p>Explore the CreatorX dashboard.</p>
+      <button class="btn btn-primary btn-large" onclick="showDashboard()">Enter CreatorX →</button>
+    </section>
+  </main>
+  <footer>© 2026 CreatorX. Built for creators.</footer>
+</div>
+
+<!-- APPLICATION DASHBOARD -->
+<div id="appPage" class="hidden">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand sidebar-brand" href="#" onclick="showDashboard()">Creator<span>X</span></a>
+    <div class="side-label">WORKSPACE</div>
+    <button class="side-link active" data-page="Overview">▦ <span>Overview</span></button>
+    <button class="side-link" data-page="My Channels">▶ <span>My Channels</span></button>
+    <button class="side-link" data-page="Idea Generator">✦ <span>Idea Generator</span></button>
+    <button class="side-link" data-page="Script Studio">✎ <span>Script Studio</span></button>
+    <button class="side-link" data-page="Video Studio">▣ <span>Video Studio</span></button>
+    <button class="side-link" data-page="Thumbnail Studio">▧ <span>Thumbnail Studio</span></button>
+    <button class="side-link" data-page="Content Calendar">▦ <span>Content Calendar</span></button>
+    <div class="side-label">MANAGEMENT</div>
+    <button class="side-link" data-page="Analytics">↗ <span>Analytics</span></button>
+    <button class="side-link" data-page="Automation">⚙ <span>Automation</span></button>
+    <button class="side-link" data-page="Settings">⚙ <span>Settings</span></button>
+    <button class="side-link back-link" onclick="showHome()">← <span>Back to Website</span></button>
+  </aside>
+
+  <div class="dashboard-main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <strong id="topbarTitle">Overview</strong>
+      <div class="topbar-right"><span class="online-dot"></span> Workspace</div>
+    </header>
+
+    <main class="dashboard-content">
+      <div id="pageContainer"></div>
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
